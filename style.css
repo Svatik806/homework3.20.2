@@ -1,0 +1,19 @@
+#controls {
+  margin-bottom: 20px;
+}
+
+#controls input {
+  width: 80px;
+  padding: 5px;
+}
+
+#boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+#boxes div {
+  display: inline-block;
+}
